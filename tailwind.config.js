@@ -1,0 +1,16 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,jsx,ts,tsx}",
+  ],
+  theme: {
+    extend: {
+        fontFamily : {
+            bricolage : ['"Bricolage Grotesque"', 'sans-serif'],
+            roboto : ['"Outfit"', 'sans-serif'],
+        }
+    },
+  },
+  plugins: [],
+}

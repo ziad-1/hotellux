@@ -1,0 +1,89 @@
+[
+    {
+        "id": "1",
+        "type": "Economy",
+        "title": "Ocean View",
+        "image": "/Images/rooms-1.jpg",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam, quam",
+        "adults": 2,
+        "size": "95 ft²",
+        "price": 49,
+        "photos": [
+            "/Images/rooms-1.jpg",
+            "/Images/rooms-1-photo-1.jpg",
+            "/Images/rooms-1-photo-2.jpg"
+        ]
+    },
+    {
+        "id": "2",
+        "type": "Luxury",
+        "title": "Sunset Suit",
+        "image": "/Images/rooms-2.jpg",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam, quam",
+        "adults": 1,
+        "size": "65 ft²",
+        "price": 45,
+        "photos": [
+            "/Images/rooms-2.jpg",
+            "/Images/rooms-2-photo-1.jpg",
+            "/Images/rooms-2-photo-2.jpg",
+            "/Images/rooms-2-photo-3.jpg"
+        ]
+    },
+    {
+        "id": "3",
+        "type": "Standard",
+        "title": "Beachfront bliss",
+        "image": "/Images/rooms-3.jpg",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam, quam",
+        "adults": 3,
+        "size": "95 ft²",
+        "price": 59,
+        "photos": [
+            "/Images/rooms-3.jpg",
+            "/Images/rooms-3-photo-1.jpg"
+        ]
+    },
+    {
+        "id": "4",
+        "type": "Economy",
+        "title": "Coastal Retreat",
+        "image": "/Images/rooms-4.jpg",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam, quam",
+        "adults": 2,
+        "size": "105 ft²",
+        "price": 99,
+        "photos": [
+            "/Images/rooms-4.jpg",
+            "/Images/rooms-4-photo-1.jpg"
+        ]
+    },
+    {
+        "id": "5",
+        "type": "Luxury",
+        "title": "Seaside Haven",
+        "image": "/Images/rooms-5.jpg",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam, quam",
+        "adults": 3,
+        "size": "75 ft²",
+        "price": 89,
+        "photos": [
+            "/Images/rooms-5.jpg",
+            "/Images/rooms-5-photo-1.jpg"
+        ]
+    },
+    {
+        "id": "6",
+        "type": "Standard",
+        "title": "Tropical Escape",
+        "image": "/Images/rooms-6.jpg",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam, quam",
+        "adults": 2,
+        "size": "50 ft²",
+        "price": 39,
+        "photos": [
+            "/Images/rooms-6.jpg",
+            "/Images/rooms-6-photo-1.jpg"
+        ]
+    }
+]
